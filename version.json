@@ -1,7 +1,7 @@
 {
-  "version": "3.1.0",
+  "version": "3.2.2",
   "filename": "DeckWinrateTracker.exe",
-  "url": "https://github.com/MaximPanfilov/unmatched-tracker-versions/releases/download/untagged-76105d2a0886c00c7dee/DeckWinrateTracker.exe",
-  "download_url": "https://github.com/MaximPanfilov/unmatched-tracker-versions/releases/download/untagged-76105d2a0886c00c7dee/DeckWinrateTracker.exe",
-  "sha256": "33dc77f8f9b6f84c040605eaa124fb44d5cdf78ed044d77093ecee7b53dccad5"
+  "url": "https://github.com/MaximPanfilov/unmatched-tracker-versions/releases/download/v3.2.2/DeckWinrateTracker.exe",
+  "download_url": "https://github.com/MaximPanfilov/unmatched-tracker-versions/releases/download/v3.2.2/DeckWinrateTracker.exe",
+  "sha256": "3a7c4b7959ec16a0aadad7858a72724e01fec281668c545b7fe2e7c3e8a3feec"
 }
